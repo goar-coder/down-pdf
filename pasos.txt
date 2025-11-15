@@ -1,0 +1,23 @@
+PASOS PARA DESCARGAR PDF DE SCRIBD
+=====================================
+
+✅ Paso 1: Abrir la página
+   - Definir URL de Scribd
+   - Crear instancia de undetected_chromedriver
+   - Navegar a la página del documento
+
+✅ Paso 2: Hacer clic en botón aceptar cookies
+   - Buscar el botón "Aceptar todo" de cookies
+   - Hacer clic usando selenium WebDriverWait
+   - Clase del botón: osano-cm-accept-all
+
+✅ Paso 3: Capturar screenshots de páginas del documento
+   - Buscar todos los div con clase "outer_page"
+   - Capturar screenshot de cada elemento completo
+   - Crear carpeta "img" si no existe
+   - Guardar cada captura como imagen PNG
+
+PRÓXIMOS PASOS:
+===============
+- [ ] Paso 4: [Por definir]
+- [ ] Paso 5: [Por definir]
